@@ -1,0 +1,5 @@
+model,best_params,blocked_CV_macroF1,test_accuracy,test_macroF1
+Logistic Regression,{'logisticregression__C': 10},0.833,0.855,0.852
+Random Forest,"{'max_depth': 8, 'min_samples_leaf': 5}",0.87,0.865,0.862
+SVM (RBF),"{'svc__C': 10, 'svc__gamma': 'scale'}",0.84,0.87,0.863
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 3}",0.861,0.886,0.885

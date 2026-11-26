@@ -1,0 +1,8 @@
+,RF_impurity,perm_Logistic_Regression,perm_Random_Forest,perm_SVM
+rms,0.243,0.27,0.135,0.29
+sd,0.226,0.198,0.113,0.287
+kurtosis,0.159,0.38,0.175,0.31
+max,0.151,0.175,0.011,0.236
+min,0.135,0.246,0.003,0.226
+crest,0.066,0.169,0.004,0.123
+skewness,0.02,0.064,0.001,0.079
