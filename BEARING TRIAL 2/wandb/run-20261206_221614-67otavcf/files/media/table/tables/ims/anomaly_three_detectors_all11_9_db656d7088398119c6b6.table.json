@@ -1,0 +1,1 @@
+{"columns":["detector","failures_caught (of 4)","median_lead_hours","healthy_with_alarm (of 8)","healthy_alarm_rate","auc_late_vs_early_failed","auc_late_vs_early_healthy"],"data":[["autoencoder",4,174.5,8,0.19,0.98,0.89],["ensemble",4,330.4,8,0.2,0.99,0.92],["isolation_forest",4,155.2,7,0.06,0.98,0.91],["one_class_svm",4,174.9,8,0.22,0.99,0.92]]}

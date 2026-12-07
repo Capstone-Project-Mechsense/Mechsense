@@ -1,0 +1,27 @@
+{
+  "os":  "Windows-11-10.0.22631-SP0",
+  "python":  "CPython 3.12.4",
+  "startedAt":  "2026-12-06T19:12:11.221362Z",
+  "program":  "c:\\Users\\USER\\Desktop\\BEARING TRIAL 2\\Bearing_MechSense_Combined.ipynb",
+  "codePath":  "c:\\Users\\USER\\Desktop\\BEARING TRIAL 2\\Bearing_MechSense_Combined.ipynb",
+  "codePathLocal":  "Bearing_MechSense_Combined.ipynb",
+  "email":  "joyce.karanja@student.moringaschool.com",
+  "root":  "c:\\Users\\USER\\Desktop\\BEARING TRIAL 2",
+  "host":  "KAYCE",
+  "executable":  "c:\\Users\\USER\\anaconda3\\envs\\learn-env\\python.exe",
+  "cpu_count":  2,
+  "cpu_count_logical":  4,
+  "disk":  {
+    "/":  {
+      "total":  "511106347008",
+      "used":  "280095531008"
+    }
+  },
+  "memory":  {
+    "total":  "3975979008"
+  },
+  "cpu":  {
+    "model":  "Intel(R) Core(TM) i7-3520M CPU @ 2.90GHz"
+  },
+  "writerId":  "01a24cc5-583c-7799-8e35-5e1ec7da2f83"
+}

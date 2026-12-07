@@ -1,0 +1,60 @@
+_wandb:
+    value:
+        cli_version: 0.31.2
+        e:
+            01a24ca8-2bc8-794f-b572-f9d1077908c1:
+                codePath: c:\Users\USER\Desktop\BEARING TRIAL 2\Bearing_MechSense_Combined.ipynb
+                codePathLocal: Bearing_MechSense_Combined.ipynb
+                cpu:
+                    model: Intel(R) Core(TM) i7-3520M CPU @ 2.90GHz
+                cpu_count: 2
+                cpu_count_logical: 4
+                disk:
+                    /:
+                        total: "511106347008"
+                        used: "280060432384"
+                email: joyce.karanja@student.moringaschool.com
+                executable: c:\Users\USER\anaconda3\envs\learn-env\python.exe
+                host: KAYCE
+                memory:
+                    total: "3975979008"
+                os: Windows-11-10.0.22631-SP0
+                program: c:\Users\USER\Desktop\BEARING TRIAL 2\Bearing_MechSense_Combined.ipynb
+                python: CPython 3.12.4
+                root: c:\Users\USER\Desktop\BEARING TRIAL 2
+                startedAt: "2026-12-06T18:40:19.364099Z"
+                writerId: 01a24ca8-2bc8-794f-b572-f9d1077908c1
+        m: []
+        python_version: 3.12.4
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+                - 78
+            "4": 3.12.4
+            "5": 0.31.2
+            "8":
+                - 1
+                - 3
+            "12": 0.31.2
+            "13": windows-amd64
+baseline_frac:
+    value: 0.1
+calibration_frac:
+    value: 0.1
+dataset:
+    value: NASA IMS sets 1-3, 20 kHz
+persistence:
+    value: 5
+validation:
+    value: leave-one-set-out
