@@ -1,0 +1,22 @@
+{
+  "preprocessing": {
+    "smoothing_window": 30,
+    "train_cap": 300.0,
+    "baseline_correction": true,
+    "baseline_n_recordings": 100
+  },
+  "feature_set": "rms only",
+  "features": [
+    "rms"
+  ],
+  "model": "Ridge",
+  "params": {
+    "alpha": 1.0
+  },
+  "prediction_postprocessing": "clip to [0, 200]",
+  "nested_cv_strict": {
+    "MAE": 40.747912643639474,
+    "MAE_last100": 95.24246590445524
+  },
+  "dummy_always_200_MAE": 53.86070051061317
+}

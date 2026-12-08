@@ -219,7 +219,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-
-IMS\1st_test\1st_test
-IMS\2nd_test
-IMS\3rd_test
+# IMS raw recordings and generated feature tables
+/IMS/1st_test/
+/IMS/2nd_test/
+/IMS/3rd_test/
+/IMS/*_CEFV.csv
+/IMS/*_CEFV_HI.csv
