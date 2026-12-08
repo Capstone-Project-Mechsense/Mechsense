@@ -86,16 +86,5 @@ The paper adaptation had limited trigger coverage and consistently overestimated
 
 The final project, in the companion `MechSense Final` folder, evaluated rolling RMS and kurtosis features and exported a snapshot random forest (`snap_RF`) for the application. Its metadata reports **28.73 h post-alarm MAE** and **24.07 h final-40-hour MAE** under leave-one-bearing-out validation. The alarm-based countdown scored **21.92 h** post-alarm MAE, and the alarm-based constant median scored **13.91 h** final-40-hour MAE. The app therefore presents its RUL estimate as indicative. These figures come from the companion notebook's Part C and `artifacts/model_metadata.json`. Its 100 h cap, operating-time clock, validation split, and evaluation windows differ from those used here. The paper experiment also scores a different set of forecast origins, so the three studies do not establish a head-to-head ranking.
 
-## Reproduce the experiments
 
-Use Python 3.11 and a Jupyter kernel with the notebook dependencies installed.
 
-```bash
-python -m pip install jupyter numpy pandas scipy matplotlib seaborn scikit-learn xgboost joblib tqdm
-```
-
-1. Start Jupyter from the repository root and select **Restart Kernel and Run All Cells** in each notebook.
-2. For **Features_RUL**, put the three `ims_set*_features.csv` files in the repository root or set `MECHSENSE_DATA_DIR` to their directory. The full run writes to `rul_outputs/`. Use `MECHSENSE_RUL_OUTPUT_DIR` to write a separate run. Setting `QUICK = True` uses smaller search grids and defaults to `rul_outputs_quick/`.
-3. For the **paper notebook**, keep the three `*_CEFV.csv` sequences in `IMS/`. The default reads those sequences and reruns scoring from the saved features. To rebuild CEFV, place the timestamp-named raw recordings under `IMS/1st_test/`, `IMS/2nd_test/`, and `IMS/3rd_test/`, then set `REBUILD_CEFV = True`. That mode rewrites the three CEFV CSVs and the Test 2 health-indicator CSV. Nested raw-data directories are discovered automatically. Verification used all three saved sequences and checked that the first raw recording from each test regenerated its saved EFV. If a checkout lacks the input files, copy them from the project's data source before running.
-
-Both notebooks use test endpoints as RUL references. The paper adaptation's nominal forecasting interval and the different scoring clocks matter when IMS recordings contain gaps. Retain the evaluation split, target cap, time basis, and scoring window when comparing values from the exported tables.
