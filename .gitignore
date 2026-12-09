@@ -218,3 +218,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw IMS vibration recordings
+/IMS/1st_test/
+/IMS/2nd_test/
+/IMS/3rd_test/
